@@ -12,7 +12,6 @@ En este repositorio encontraras una recopilación de los archivos README.md de l
 
 -Creacion de Apps personalizadas para la facilitación de toma de decisiones para el usuario final.
 
-Los proyectos se llevaron a cabo con el uso de Inteligencia Artificial en diferentes medidas dependiendo del contexto del proyecto. Por decir un ejemplo: Las aplicaciones son creadas en su totalidad con código generado por IA pero con un trabajo previo en los datos de limpieza, DEA y Modelos de ML que generan los criterios correctos para una app adecuada para nuestro caso particular.
-
+Los proyectos se llevaron a cabo con el uso de *Inteligencia Artificial* en diferentes medidas dependiendo del contexto del proyecto. Por decir un ejemplo: Las aplicaciones son creadas en su totalidad con código generado por IA porque el objetivo no es el hecho de crear una app en si misma, sino la de dar un ejemplo de como funcionaria el deploiment adecuado de todo el trabajo previo.
 
 
